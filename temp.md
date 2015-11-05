@@ -1,0 +1,1 @@
+ <a href="list.do?rno=${dto.list_no }"><img src="buger/Img/${dto.buger_img }" alt=""></a>
